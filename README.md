@@ -1,4 +1,4 @@
-# apple_forcasting
+# apple_forecasting
 a time serie analysis of apple stock close price between 2000 and 2023
 
 **Description des Données de l'Action Apple dans le Fichier `World-Stock-Prices-Dataset.csv`**
